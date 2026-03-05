@@ -1,0 +1,13 @@
+{
+  "name": "visual-architect-landing",
+  "version": "1.0.0",
+  "description": "Premium Landing Page for Pujalte Fotografía & Desarrollo",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "Antigravity",
+  "license": "ISC"
+}

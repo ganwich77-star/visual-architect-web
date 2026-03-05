@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Visual Architect | Pujalte Fotografía & Desarrollo</title>
+    <meta name="description"
+        content="Sinergia entre fotografía profesional y desarrollo arquitectónico visual. Creamos experiencias digitales únicas.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="dark-theme">
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="navbar" id="navbar">
+            <div class="container">
+                <a href="#" class="logo">
+                    <span class="text-gradient">VISUAL</span> ARCHITECT
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#hero" class="active">Inicio</a></li>
+                    <li><a href="#fotografia">Fotografía</a></li>
+                    <li><a href="#desarrollo">Desarrollo</a></li>
+                    <li><a href="#sobre-mi">Ecosistema</a></li>
+                    <li><a href="#contacto" class="nav-btn">Contacto</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section"
+            style="background-image: linear-gradient(rgba(13, 17, 23, 0.7), rgba(13, 17, 23, 0.7)), url('hero.png'); background-size: cover; background-position: center;">
+            <div class="hero-background">
+                <div class="glow-circle circle-1"></div>
+                <div class="glow-circle circle-2"></div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-subtitle reveal">BIENVENIDO AL FUTURO VISUAL</h2>
+                    <h1 class="hero-title reveal">Sinergia entre <span class="text-gradient">Arte</span> y <span
+                            class="text-gradient">Código</span></h1>
+                    <p class="hero-description reveal">Como Visual Architect, fusiono la precisión técnica del
+                        desarrollo con la sensibilidad artística de la fotografía de alto impacto.</p>
+                    <div class="hero-actions reveal">
+                        <a href="#fotografia" class="btn btn-primary">Ver Portafolio</a>
+                        <a href="#contacto" class="btn btn-secondary">Solicitar Proyecto</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Desplazar</span>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-num">10+</span>
+                        <span class="stat-label">Años de Experticia</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">200+</span>
+                        <span class="stat-label">Proyectos Entregados</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">50+</span>
+                        <span class="stat-label">Clientes Globales</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">99%</span>
+                        <span class="stat-label">Satisfacción</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section (Main Sections from Stitch) -->
+        <section id="fotografia" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title reveal">Fotografía de <span class="text-gradient">Arquitectura</span></h2>
+                    <p class="section-desc">Capturando la esencia de cada estructura con una mirada técnica y creativa.
+                    </p>
+                </div>
+                <div class="gallery-grid">
+                    <!-- Placeholder for generated images -->
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1470&auto=format&fit=crop"
+                            alt="Arquitectura Moderna">
+                        <div class="gallery-overlay">
+                            <h3>Edificios Corporativos</h3>
+                            <p>Técnica de luz natural.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1510672854261-23506190209c?q=80&w=1470&auto=format&fit=crop"
+                            alt="Interiorismo">
+                        <div class="gallery-overlay">
+                            <h3>Interiorismo Premium</h3>
+                            <p>Espacios minimalistas.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1471&auto=format&fit=crop"
+                            alt="Detalles">
+                        <div class="gallery-overlay">
+                            <h3>Detalles Estructurales</h3>
+                            <p>Macrofotografía arquitectónica.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="desarrollo" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title reveal">Desarrollo <span class="text-gradient">Full-Stack</span></h2>
+                    <p class="section-desc">Arquitecturas digitales escalables, limpias y orientadas a resultados.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <i class="fas fa-code"></i>
+                        <h3>WordPress Expert</h3>
+                        <p>Desarrollo de temas y plugins a medida con optimización extrema.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <i class="fas fa-layer-group"></i>
+                        <h3>Single Page Apps</h3>
+                        <p>Experiencias dinámicas y rápidas utilizando las últimas tecnologías.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <i class="fas fa-database"></i>
+                        <h3>Arquitectura de Datos</h3>
+                        <p>Sistemas multitenant y motores centralizados de gestión.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CMS Preview Section (from Stitch) -->
+        <section id="cms" class="section">
+            <div class="container">
+                <div class="cms-preview reveal">
+                    <div class="cms-header">
+                        <div class="dots"><span></span><span></span><span></span></div>
+                        <div class="address-bar">admin.visualarchitect.pro</div>
+                    </div>
+                    <div class="cms-body">
+                        <div class="cms-sidebar">
+                            <div class="sidebar-item active"><i class="fas fa-chart-line"></i> Dashboard</div>
+                            <div class="sidebar-item"><i class="fas fa-images"></i> Galerías</div>
+                            <div class="sidebar-item"><i class="fas fa-users"></i> Clientes</div>
+                            <div class="sidebar-item"><i class="fas fa-cog"></i> Ajustes</div>
+                        </div>
+                        <div class="cms-main">
+                            <h3>Gestor de Contenidos Inteligente</h3>
+                            <p>Control total sobre tu ecosistema visual desde una interfaz minimalista y robusta.</p>
+                            <div class="cms-stats">
+                                <div class="mini-stat"><span>Carga</span> 0.4s</div>
+                                <div class="mini-stat"><span>Eventos</span> 1.2k</div>
+                                <div class="mini-stat"><span>Salud</span> 100%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="contacto" class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-info">
+                        <h3 class="logo"><span class="text-gradient">VISUAL</span> ARCHITECT</h3>
+                        <p>Transformando visiones en realidades digitales y visuales desde 2012.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Enlaces</h4>
+                        <ul>
+                            <li><a href="#hero">Inicio</a></li>
+                            <li><a href="#fotografia">Fotografía</a></li>
+                            <li><a href="#desarrollo">Desarrollo</a></li>
+                            <li><a href="#sobre-mi">Ecosistema</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contacto</h4>
+                        <p><i class="fas fa-envelope"></i> info@pujaltefotografia.com</p>
+                        <p><i class="fas fa-phone"></i> +34 600 000 000</p>
+                        <p><i class="fas fa-location-dot"></i> Madrid, España</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Visual Architect. Desarrollado con pasión.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Main JS -->
+    <script src="main.js"></script>
+</body>
+
+</html>
