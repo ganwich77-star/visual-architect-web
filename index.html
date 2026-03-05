@@ -144,9 +144,9 @@
         </div>
         <span class="font-bold text-base tracking-tight">Visual<span class="text-primary">Architect</span></span>
       </div>
-      <button class="p-2 rounded-full hover:bg-primary/10 transition-colors">
+      <a href="admin.html" class="p-2 rounded-full hover:bg-primary/10 transition-colors">
         <span class="material-symbols-outlined text-primary">admin_panel_settings</span>
-      </button>
+      </a>
     </div>
   </header>
 
@@ -165,11 +165,11 @@
           Transformo visiones en experiencias digitales disruptivas y capturo la esencia.
         </p>
         <div class="flex gap-4 pt-4">
-          <button
+          <a href="#servicios"
             class="bg-primary text-white px-8 py-4 rounded-xl font-bold flex items-center gap-2 shadow-lg active:scale-95 transition-transform shadow-[0_25px_50px_-12px_rgba(238,108,43,0.5)]">
             Ver Portafolio
             <span class="material-symbols-outlined text-sm">arrow_forward</span>
-          </button>
+          </a>
         </div>
       </div>
 
@@ -235,8 +235,8 @@
       </div>
     </section>
 
-    <!-- Testimonios -->
-    <section class="py-20 px-6">
+    <!-- Testimonios / Galería -->
+    <section id="galeria" class="py-20 px-6">
       <h2 class="text-2xl font-black mb-8 flex items-center gap-2">
         <span class="material-symbols-outlined text-primary fill-1">star</span>
         Reseñas de Google
@@ -273,7 +273,8 @@
     <section id="contacto" class="px-6 py-20">
       <div class="glass p-8 rounded-[3rem] space-y-6">
         <h2 class="text-3xl font-black">Hablemos.</h2>
-        <form class="space-y-4">
+        <form class="space-y-4"
+          onsubmit="event.preventDefault(); alert('¡Gracias! Me pondré en contacto contigo a la velocidad de la luz.'); this.reset();">
           <input type="text" placeholder="Nombre"
             class="w-full bg-slate-100 dark:bg-slate-800 border-none rounded-2xl p-4 focus:ring-2 ring-primary transition-all" />
           <input type="email" placeholder="Email"
@@ -309,7 +310,8 @@
   <nav
     class="fixed bottom-6 left-6 right-6 z-[70] bg-white/70 dark:bg-background-dark/70 backdrop-blur-2xl border border-white/20 px-8 py-4 rounded-full shadow-2xl max-w-xl mx-auto">
     <div class="flex justify-between items-center">
-      <a class="flex flex-col items-center gap-1 text-primary" href="#">
+      <a class="flex flex-col items-center gap-1 text-primary" href="#"
+        onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
         <span class="material-symbols-outlined fill-1">home</span>
         <span class="text-[10px] font-bold uppercase tracking-widest">Inicio</span>
       </a>

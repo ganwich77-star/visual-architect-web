@@ -62,7 +62,8 @@
             </div>
         </div>
         <div class="flex items-center gap-2">
-            <button class="p-2 rounded-full hover:bg-primary/10 transition-colors">
+            <button onclick="alert('Sin notificaciones pendientes')"
+                class="p-2 rounded-full hover:bg-primary/10 transition-colors">
                 <span class="material-symbols-outlined">notifications</span>
             </button>
             <div class="size-10 rounded-full bg-cover bg-center border-2 border-primary"
@@ -109,7 +110,7 @@
                             <p class="text-xs text-slate-500">Último cambio: Hoy</p>
                         </div>
                     </div>
-                    <button
+                    <button onclick="alert('Abriendo editor de contenido... (Carga de CMS en progreso)')"
                         class="px-6 py-2 bg-primary text-white text-sm font-bold rounded-full shadow-lg shadow-primary/30">Editar</button>
                 </div>
             </div>
@@ -121,19 +122,22 @@
     <nav
         class="fixed bottom-4 left-4 right-4 bg-white/70 dark:bg-background-dark/70 backdrop-blur-xl border border-white/50 dark:border-white/10 px-6 py-3 rounded-3xl shadow-xl z-50 max-w-md mx-auto">
         <div class="flex justify-between items-center max-w-md mx-auto">
-            <a class="flex flex-col items-center gap-1 text-primary" href="#">
+            <a class="flex flex-col items-center gap-1 text-primary" href="admin.html">
                 <span class="material-symbols-outlined fill-1">dashboard</span>
                 <span class="text-[10px] font-bold">Panel</span>
             </a>
-            <a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+            <a class="flex flex-col items-center gap-1 text-slate-400" href="#"
+                onclick="alert('Sección Páginas: Próximamente en v3.1')">
                 <span class="material-symbols-outlined">edit_document</span>
                 <span class="text-[10px] font-medium">Páginas</span>
             </a>
-            <a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+            <a class="flex flex-col items-center gap-1 text-slate-400" href="#"
+                onclick="alert('Librería de Medios: Próximamente en v3.1')">
                 <span class="material-symbols-outlined">perm_media</span>
                 <span class="text-[10px] font-medium">Librería</span>
             </a>
-            <a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+            <a class="flex flex-col items-center gap-1 text-slate-400" href="#"
+                onclick="alert('Ajustes del Sistema: Próximamente en v3.1')">
                 <span class="material-symbols-outlined">settings</span>
                 <span class="text-[10px] font-medium">Ajustes</span>
             </a>
