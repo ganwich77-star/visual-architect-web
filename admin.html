@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Visual Architect Admin | Dashboard</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee6c2b",
+                        "background-light": "#fafafa",
+                        "background-dark": "#1a1412",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "1.5rem", "xl": "2rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            min-height: 100dvh;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .fill-1 {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-gradient-to-br from-slate-50 to-orange-50/30 dark:from-background-dark dark:to-background-dark/90 font-display text-slate-900 dark:text-slate-100 min-h-screen">
+    <header
+        class="sticky top-0 z-50 bg-white/40 dark:bg-background-dark/40 backdrop-blur-xl border-b border-white/20 dark:border-white/5 px-4 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <div class="size-10 rounded-full bg-primary/20 flex items-center justify-center">
+                <span class="material-symbols-outlined text-primary">architecture</span>
+            </div>
+            <div>
+                <h1 class="text-lg font-bold leading-tight">VA Admin</h1>
+                <p class="text-xs text-slate-500 dark:text-slate-400">v3.0.0 • Visual Architect</p>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <button class="p-2 rounded-full hover:bg-primary/10 transition-colors">
+                <span class="material-symbols-outlined">notifications</span>
+            </button>
+            <div class="size-10 rounded-full bg-cover bg-center border-2 border-primary"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFu58JL7QO9SwnHAfNAEk9diaDNDms8s0HgtnhIKloKvojQcB71uF1vjAEdSdKm01lDhJUVLlolGqfi0PyjvXPO2_mbkXYy4Ho6c9hK0s1U1eS5CNyTlSpm5apqnnTTOLTSIBJN9Lrfw_NXTo214JOqHK0Fym3wHumVCBPp_9rwnTIOEUxa6me5u9xvwtC4psbc6qtZQQvD7hNfn4m2sz7CM0XIvRyAgTvnaBtWFaTnoVucOFSmwDzwcf5tvSxeoN3nsLTBvzo48I')">
+            </div>
+        </div>
+    </header>
+    <main class="pb-24 px-4 max-w-2xl mx-auto flex flex-col min-h-screen">
+        <section class="py-6">
+            <div class="grid grid-cols-2 gap-3">
+                <div
+                    class="bg-white/60 dark:bg-white/5 backdrop-blur-md p-4 rounded-2xl border border-white/50 dark:border-white/10 shadow-sm">
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Estado Web</p>
+                    <div class="flex items-end justify-between mt-1">
+                        <p class="text-2xl font-bold">99%</p>
+                        <span
+                            class="text-xs font-medium text-green-600 bg-green-50 px-1.5 py-0.5 rounded">Optimizado</span>
+                    </div>
+                </div>
+                <div
+                    class="bg-white/60 dark:bg-white/5 backdrop-blur-md p-4 rounded-2xl border border-white/50 dark:border-white/10 shadow-sm">
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Visitas</p>
+                    <div class="flex items-end justify-between mt-1">
+                        <p class="text-2xl font-bold">2.4k</p>
+                        <span class="text-xs font-medium text-primary bg-primary/10 px-1.5 py-0.5 rounded">+15%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="mb-8">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="text-lg font-extrabold tracking-tight">Gestión de Contenido</h2>
+                <a href="index.html" class="text-primary text-sm font-semibold">Ver Web</a>
+            </div>
+            <div class="space-y-3">
+                <div
+                    class="flex items-center justify-between p-4 bg-white/60 dark:bg-white/5 backdrop-blur-md rounded-2xl border border-white/50 dark:border-white/10 shadow-sm">
+                    <div class="flex items-center gap-4">
+                        <div class="size-10 bg-primary/10 text-primary rounded-lg flex items-center justify-center">
+                            <span class="material-symbols-outlined">home</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold">Página Principal</p>
+                            <p class="text-xs text-slate-500">Último cambio: Hoy</p>
+                        </div>
+                    </div>
+                    <button
+                        class="px-6 py-2 bg-primary text-white text-sm font-bold rounded-full shadow-lg shadow-primary/30">Editar</button>
+                </div>
+            </div>
+        </section>
+        <footer class="mt-auto py-8 text-center text-[10px] text-slate-400 uppercase tracking-widest opacity-60">
+            © 2026 Visual Architect Admin
+        </footer>
+    </main>
+    <nav
+        class="fixed bottom-4 left-4 right-4 bg-white/70 dark:bg-background-dark/70 backdrop-blur-xl border border-white/50 dark:border-white/10 px-6 py-3 rounded-3xl shadow-xl z-50 max-w-md mx-auto">
+        <div class="flex justify-between items-center max-w-md mx-auto">
+            <a class="flex flex-col items-center gap-1 text-primary" href="#">
+                <span class="material-symbols-outlined fill-1">dashboard</span>
+                <span class="text-[10px] font-bold">Panel</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+                <span class="material-symbols-outlined">edit_document</span>
+                <span class="text-[10px] font-medium">Páginas</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+                <span class="material-symbols-outlined">perm_media</span>
+                <span class="text-[10px] font-medium">Librería</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+                <span class="material-symbols-outlined">settings</span>
+                <span class="text-[10px] font-medium">Ajustes</span>
+            </a>
+        </div>
+    </nav>
+</body>
+
+</html>
