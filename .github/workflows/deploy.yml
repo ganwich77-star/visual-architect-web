@@ -27,3 +27,5 @@ jobs:
           package.json
           package-lock.json
           README.md
+          stitch_landing_pujaltefotografia/**
+          stitch_landing_pujaltefotografia.zip
